@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 567 756">
+  <!-- 二重矩形枠 -->
+  <rect x="20" y="20" width="527" height="716" rx="2" ry="2" fill="none" stroke="#333" stroke-width="1.5"/>
+  <rect x="28" y="28" width="511" height="700" rx="1" ry="1" fill="none" stroke="#333" stroke-width="0.5"/>
+  <!-- 上部中央オーナメント -->
+  <path d="M253.5,24 Q268.5,14 283.5,24 Q298.5,14 313.5,24" fill="none" stroke="#333" stroke-width="1.2" opacity="0.6"/>
+  <circle cx="283.5" cy="19" r="2.5" fill="#333" opacity="0.6"/>
+  <!-- 下部中央オーナメント -->
+  <path d="M253.5,732 Q268.5,742 283.5,732 Q298.5,742 313.5,732" fill="none" stroke="#333" stroke-width="1.2" opacity="0.6"/>
+</svg>

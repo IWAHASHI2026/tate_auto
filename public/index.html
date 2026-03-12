@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>表彰盾 テキスト自動レイアウト</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>表彰盾 テキスト自動レイアウト</h1>
+  </header>
+
+  <main>
+    <div class="panel-left">
+      <section class="template-section">
+        <h2>テンプレート選択</h2>
+        <div class="template-grid">
+          <button class="template-btn selected" data-template="a">
+            <img src="images/a.svg" alt="テンプレートA" class="template-thumb">
+            <span>A</span>
+          </button>
+          <button class="template-btn" data-template="b">
+            <img src="images/b.svg" alt="テンプレートB" class="template-thumb">
+            <span>B</span>
+          </button>
+          <button class="template-btn" data-template="c">
+            <img src="images/c.svg" alt="テンプレートC" class="template-thumb">
+            <span>C</span>
+          </button>
+          <button class="template-btn" data-template="d">
+            <img src="images/d.svg" alt="テンプレートD" class="template-thumb">
+            <span>D</span>
+          </button>
+          <button class="template-btn" data-template="e">
+            <img src="images/e.svg" alt="テンプレートE" class="template-thumb">
+            <span>E</span>
+          </button>
+          <button class="template-btn" data-template="f">
+            <img src="images/f.svg" alt="テンプレートF" class="template-thumb">
+            <span>F</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="input-section">
+        <h2>テキスト入力</h2>
+        <div class="form-group">
+          <label for="eventName">イベント名</label>
+          <input type="text" id="eventName" value="第1回〇〇〇コンテスト" placeholder="例: 第1回〇〇〇コンテスト">
+        </div>
+        <div class="form-group">
+          <label for="awardName">賞名</label>
+          <input type="text" id="awardName" value="最優秀賞" placeholder="例: 最優秀賞">
+        </div>
+        <div class="form-group">
+          <label for="recipientName">受賞者名</label>
+          <input type="text" id="recipientName" value="鈴木 太郎" placeholder="例: 鈴木 太郎">
+        </div>
+        <div class="form-group">
+          <label for="bodyText">本文</label>
+          <textarea id="bodyText" rows="3" placeholder="例: あなたは「〇〇〇コンテスト」において優秀な成績を収められましたのでここにその栄誉を讃えこれを表彰いたします">あなたは「〇〇〇コンテスト」において優秀な成績を収められましたのでここにその栄誉を讃えこれを表彰いたします</textarea>
+        </div>
+        <div class="form-group">
+          <label for="dateText">日付</label>
+          <input type="text" id="dateText" value="令和5年9月吉日" placeholder="例: 令和5年9月吉日">
+        </div>
+        <div class="form-group">
+          <label for="orgName">団体名</label>
+          <input type="text" id="orgName" value="株式会社 ナイレヤ" placeholder="例: 株式会社 ナイレヤ">
+        </div>
+        <div class="form-group">
+          <label for="representativeName">代表者名</label>
+          <input type="text" id="representativeName" value="代表取締役 名入 花子" placeholder="例: 代表取締役 名入 花子">
+        </div>
+      </section>
+
+      <button id="downloadBtn" class="download-btn">SVGダウンロード</button>
+    </div>
+
+    <div class="panel-right">
+      <h2>プレビュー</h2>
+      <div class="preview-area">
+        <div id="previewContainer"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/text-utils.js"></script>
+  <script src="js/templates.js"></script>
+  <script src="js/layout-engine.js"></script>
+  <script src="js/svg-renderer.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

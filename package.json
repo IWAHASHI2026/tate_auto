@@ -1,0 +1,12 @@
+{
+  "name": "award-plaque-generator",
+  "version": "1.0.0",
+  "description": "表彰盾テキスト自動レイアウトツール",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.0.0"
+  }
+}

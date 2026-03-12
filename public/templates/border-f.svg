@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 567 756">
+  <rect x="20" y="20" width="527" height="716" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+  <!-- 四隅にL字型太線 -->
+  <!-- 左上 -->
+  <line x1="20" y1="20" x2="40" y2="20" stroke="#1a1a1a" stroke-width="3"/>
+  <line x1="20" y1="20" x2="20" y2="40" stroke="#1a1a1a" stroke-width="3"/>
+  <!-- 右上 -->
+  <line x1="547" y1="20" x2="527" y2="20" stroke="#1a1a1a" stroke-width="3"/>
+  <line x1="547" y1="20" x2="547" y2="40" stroke="#1a1a1a" stroke-width="3"/>
+  <!-- 左下 -->
+  <line x1="20" y1="736" x2="40" y2="736" stroke="#1a1a1a" stroke-width="3"/>
+  <line x1="20" y1="736" x2="20" y2="716" stroke="#1a1a1a" stroke-width="3"/>
+  <!-- 右下 -->
+  <line x1="547" y1="736" x2="527" y2="736" stroke="#1a1a1a" stroke-width="3"/>
+  <line x1="547" y1="736" x2="547" y2="716" stroke="#1a1a1a" stroke-width="3"/>
+  <!-- 上下中央に太線アクセント -->
+  <line x1="253.5" y1="20" x2="313.5" y2="20" stroke="#1a1a1a" stroke-width="3"/>
+  <line x1="253.5" y1="736" x2="313.5" y2="736" stroke="#1a1a1a" stroke-width="3"/>
+</svg>
